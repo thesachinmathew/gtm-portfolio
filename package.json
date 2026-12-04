@@ -1,0 +1,11 @@
+{
+  "name": "gtm-portfolio",
+  "version": "1.0.0",
+  "description": "GTM and B2B marketing portfolio website",
+  "scripts": {
+    "start": "npx --yes live-server --port=5173 --open=/ --entry-file=index.html .",
+    "serve": "python3 -m http.server 5173",
+    "check": "node --check js/data.js && node --check js/app.js"
+  },
+  "license": "MIT"
+}
